@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="青年百億海外圓夢基金計畫非官方快速導覽，整理申請資格、組別差異、流程、文件準備與官方來源。">
+  <title>青年百億海外圓夢基金計畫快速導覽</title>
+  <style>
+    :root {
+      --paper: #f7f8f4;
+      --paper-2: #eef3ee;
+      --ink: #182322;
+      --muted: #5b6865;
+      --line: #c8d3ce;
+      --teal: #0b6f70;
+      --teal-2: #064f55;
+      --leaf: #7aa63f;
+      --sky: #d9ebf0;
+      --gold: #d6a83f;
+      --coral: #c8503d;
+      --white: #ffffff;
+      --shadow: 0 18px 50px rgba(21, 36, 34, 0.12);
+      --radius: 8px;
+      --max: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      line-height: 1.65;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      border-bottom: 1px solid rgba(24, 35, 34, 0.12);
+      background: rgba(247, 248, 244, 0.92);
+      backdrop-filter: blur(18px);
+    }
+
+    .nav {
+      width: min(var(--max), calc(100% - 40px));
+      min-height: 64px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      letter-spacing: 0;
+    }
+
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      border: 2px solid var(--ink);
+      background:
+        linear-gradient(135deg, transparent 48%, var(--ink) 49%, var(--ink) 54%, transparent 55%),
+        linear-gradient(90deg, var(--teal) 0 50%, var(--gold) 50% 100%);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .nav-links a {
+      padding: 8px 10px;
+      border-radius: 6px;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      background: var(--sky);
+      color: var(--teal-2);
+      outline: none;
+    }
+
+    .hero {
+      min-height: calc(100vh - 64px);
+      display: grid;
+      align-items: center;
+      padding: 56px 0 44px;
+      background:
+        radial-gradient(circle at 84% 20%, rgba(122, 166, 63, 0.18), transparent 28%),
+        linear-gradient(180deg, var(--paper) 0%, var(--paper-2) 100%);
+    }
+
+    .hero-inner {
+      width: min(var(--max), calc(100% - 40px));
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(320px, 0.95fr);
+      gap: 48px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      width: fit-content;
+      margin: 0 0 16px;
+      padding: 6px 10px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--teal-2);
+      background: rgba(255, 255, 255, 0.62);
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    h1,
+    h2,
+    h3 {
+      margin: 0;
+      line-height: 1.15;
+      letter-spacing: 0;
+      text-wrap: pretty;
+    }
+
+    h1 {
+      max-width: 760px;
+      font-family: "Songti TC", "Noto Serif TC", serif;
+      font-size: clamp(3rem, 7vw, 6.2rem);
+      font-weight: 800;
+    }
+
+    h2 {
+      font-size: clamp(2rem, 4vw, 3.6rem);
+      font-family: "Songti TC", "Noto Serif TC", serif;
+    }
+
+    h3 {
+      font-size: 1.35rem;
+    }
+
+    .lead {
+      max-width: 680px;
+      margin: 22px 0 0;
+      color: var(--muted);
+      font-size: clamp(1.05rem, 1.8vw, 1.3rem);
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 32px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 16px;
+      border: 1px solid var(--ink);
+      border-radius: 6px;
+      background: var(--ink);
+      color: var(--white);
+      font-weight: 800;
+      box-shadow: 0 8px 0 rgba(24, 35, 34, 0.16);
+      transition: transform 160ms ease, box-shadow 160ms ease, background 160ms ease;
+    }
+
+    .button:hover,
+    .button:focus-visible {
+      transform: translateY(2px);
+      box-shadow: 0 4px 0 rgba(24, 35, 34, 0.18);
+      outline: none;
+    }
+
+    .button.secondary {
+      background: transparent;
+      color: var(--ink);
+      box-shadow: none;
+    }
+
+    .route-visual {
+      position: relative;
+      min-height: 520px;
+      border: 1px solid rgba(24, 35, 34, 0.16);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background:
+        linear-gradient(90deg, rgba(24, 35, 34, 0.05) 1px, transparent 1px),
+        linear-gradient(180deg, rgba(24, 35, 34, 0.05) 1px, transparent 1px),
+        linear-gradient(145deg, #e9f2ef 0%, #ffffff 52%, #d7e7ed 100%);
+      background-size: 44px 44px, 44px 44px, auto;
+      box-shadow: var(--shadow);
+    }
+
+    .route-line {
+      position: absolute;
+      inset: 72px 54px 96px 54px;
+      border: 3px solid var(--teal);
+      border-left-color: transparent;
+      border-bottom-color: transparent;
+      transform: skew(-10deg) rotate(-7deg);
+    }
+
+    .route-dot {
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      border: 3px solid var(--ink);
+      background: var(--gold);
+      border-radius: 50%;
+    }
+
+    .route-dot.one { left: 64px; bottom: 86px; }
+    .route-dot.two { left: 44%; top: 98px; background: var(--coral); }
+    .route-dot.three { right: 64px; top: 188px; background: var(--leaf); }
+
+    .passport {
+      position: absolute;
+      left: 36px;
+      top: 44px;
+      width: 150px;
+      min-height: 204px;
+      padding: 22px 18px;
+      border-radius: 6px;
+      background: var(--teal-2);
+      color: var(--white);
+      box-shadow: 0 22px 40px rgba(6, 79, 85, 0.24);
+      transform: rotate(-5deg);
+    }
+
+    .passport strong {
+      display: block;
+      font-size: 1.7rem;
+      line-height: 1.1;
+      font-family: "Songti TC", "Noto Serif TC", serif;
+    }
+
+    .passport span {
+      display: block;
+      margin-top: 70px;
+      color: rgba(255, 255, 255, 0.72);
+      font-size: 0.78rem;
+    }
+
+    .boarding {
+      position: absolute;
+      right: 28px;
+      bottom: 42px;
+      width: min(310px, calc(100% - 56px));
+      padding: 18px;
+      border: 1px solid rgba(24, 35, 34, 0.18);
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.86);
+      box-shadow: 0 18px 44px rgba(24, 35, 34, 0.12);
+    }
+
+    .boarding .label {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+    }
+
+    .boarding .big {
+      margin-top: 12px;
+      font-size: 2.2rem;
+      font-weight: 900;
+      color: var(--teal-2);
+      line-height: 1;
+    }
+
+    .boarding .small {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    main {
+      background: var(--paper);
+    }
+
+    section {
+      padding: 84px 0;
+    }
+
+    .wrap {
+      width: min(var(--max), calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(260px, 0.55fr);
+      gap: 32px;
+      align-items: end;
+      margin-bottom: 34px;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .notice-grid,
+    .cards,
+    .source-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .notice,
+    .card,
+    .source-card,
+    .timeline-item,
+    .strategy-item,
+    .checklist {
+      border: 1px solid rgba(24, 35, 34, 0.14);
+      border-radius: var(--radius);
+      background: var(--white);
+      box-shadow: 0 8px 26px rgba(24, 35, 34, 0.06);
+    }
+
+    .notice {
+      padding: 20px;
+    }
+
+    .notice strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 1.05rem;
+    }
+
+    .notice p,
+    .card p,
+    .source-card p,
+    .timeline-item p,
+    .strategy-item p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .notice.deadline {
+      background: var(--ink);
+      color: var(--white);
+    }
+
+    .notice.deadline p {
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    .card {
+      padding: 24px;
+      min-height: 270px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .card .tag {
+      width: fit-content;
+      padding: 5px 9px;
+      border-radius: 999px;
+      background: var(--paper-2);
+      color: var(--teal-2);
+      font-size: 0.82rem;
+      font-weight: 800;
+    }
+
+    .card ul,
+    .timeline-item ul {
+      margin: 0;
+      padding-left: 1.1rem;
+      color: var(--muted);
+    }
+
+    .compare {
+      display: grid;
+      grid-template-columns: 220px repeat(2, minmax(0, 1fr));
+      border: 1px solid rgba(24, 35, 34, 0.16);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--white);
+      box-shadow: var(--shadow);
+    }
+
+    .compare div {
+      padding: 18px;
+      border-bottom: 1px solid rgba(24, 35, 34, 0.12);
+      border-right: 1px solid rgba(24, 35, 34, 0.12);
+    }
+
+    .compare div:nth-child(3n) {
+      border-right: 0;
+    }
+
+    .compare div:nth-last-child(-n+3) {
+      border-bottom: 0;
+    }
+
+    .compare .head {
+      background: var(--ink);
+      color: var(--white);
+      font-weight: 900;
+    }
+
+    .compare .label {
+      background: var(--paper-2);
+      font-weight: 900;
+      color: var(--teal-2);
+    }
+
+    .timeline {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .timeline-item {
+      padding: 16px;
+      min-height: 176px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .timeline-item::before {
+      content: attr(data-step);
+      display: block;
+      margin-bottom: 32px;
+      color: var(--coral);
+      font-weight: 900;
+      font-size: 0.9rem;
+    }
+
+    .timeline-item strong {
+      display: block;
+      margin-bottom: 8px;
+      line-height: 1.25;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: minmax(0, 0.78fr) minmax(320px, 0.62fr);
+      gap: 26px;
+      align-items: start;
+    }
+
+    .strategy-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .strategy-item {
+      padding: 18px;
+      display: grid;
+      grid-template-columns: 42px minmax(0, 1fr);
+      gap: 14px;
+    }
+
+    .strategy-item b {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--sky);
+      color: var(--teal-2);
+    }
+
+    .checklist {
+      padding: 22px;
+      position: sticky;
+      top: 92px;
+    }
+
+    .checklist h3 {
+      margin-bottom: 12px;
+    }
+
+    .check {
+      display: grid;
+      grid-template-columns: 22px minmax(0, 1fr);
+      gap: 10px;
+      align-items: start;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(24, 35, 34, 0.1);
+      color: var(--muted);
+      cursor: pointer;
+    }
+
+    .check:last-child {
+      border-bottom: 0;
+    }
+
+    .check input {
+      width: 18px;
+      height: 18px;
+      margin-top: 4px;
+      accent-color: var(--teal);
+    }
+
+    .source-card {
+      padding: 20px;
+      min-height: 170px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .source-card a {
+      color: var(--teal-2);
+      font-weight: 900;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+
+    .cta-band {
+      padding: 54px 0;
+      background: var(--ink);
+      color: var(--white);
+    }
+
+    .cta-inner {
+      width: min(var(--max), calc(100% - 40px));
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .cta-inner p {
+      max-width: 680px;
+      margin: 10px 0 0;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    footer {
+      padding: 34px 0;
+      background: #111a19;
+      color: rgba(255, 255, 255, 0.72);
+      font-size: 0.92rem;
+    }
+
+    footer .wrap {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 980px) {
+      .hero-inner,
+      .section-head,
+      .split {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        min-height: auto;
+      }
+
+      .route-visual {
+        min-height: 430px;
+      }
+
+      .notice-grid,
+      .cards,
+      .source-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .timeline {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .compare {
+        grid-template-columns: 1fr;
+      }
+
+      .compare div,
+      .compare div:nth-child(3n),
+      .compare div:nth-last-child(-n+3) {
+        border-right: 0;
+        border-bottom: 1px solid rgba(24, 35, 34, 0.12);
+      }
+
+      .compare div:last-child {
+        border-bottom: 0;
+      }
+
+      .compare .label {
+        border-top: 2px solid var(--teal);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav {
+        width: min(100% - 28px, var(--max));
+        min-height: auto;
+        padding: 12px 0;
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .nav-links {
+        justify-content: flex-start;
+      }
+
+      .hero-inner,
+      .wrap,
+      .cta-inner {
+        width: min(100% - 28px, var(--max));
+      }
+
+      section {
+        padding: 58px 0;
+      }
+
+      .route-visual {
+        min-height: 360px;
+      }
+
+      .passport {
+        width: 128px;
+        min-height: 168px;
+      }
+
+      .boarding .big {
+        font-size: 1.7rem;
+      }
+
+      .timeline {
+        grid-template-columns: 1fr;
+      }
+
+      .cta-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="主選單">
+      <a class="brand" href="#top" aria-label="回到頁首">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>青年百億計畫導覽</span>
+      </a>
+      <div class="nav-links">
+        <a href="#status">目前狀態</a>
+        <a href="#groups">組別比較</a>
+        <a href="#process">申請流程</a>
+        <a href="#prepare">準備策略</a>
+        <a href="#sources">官方來源</a>
+      </div>
+    </nav>
+  </header>
+
+  <div id="top" class="hero">
+    <div class="hero-inner">
+      <div>
+        <p class="eyebrow">非官方整理｜資料更新 2026.05.13</p>
+        <h1>青年百億海外圓夢基金計畫快速導覽</h1>
+        <p class="lead">把官方計畫、組別差異、報名狀態、申請文件與準備策略整理成一頁。適合先判斷自己該看哪一組、該準備什麼，再回官方網站下載最新簡章與送件。</p>
+        <div class="actions">
+          <a class="button" href="https://twpathfinder.org/downloads" target="_blank" rel="noopener">前往官方簡章</a>
+          <a class="button secondary" href="#prepare">查看申請檢核</a>
+        </div>
+      </div>
+      <div class="route-visual" role="img" aria-label="海外圓夢路線、護照與登機證意象">
+        <div class="route-line" aria-hidden="true"></div>
+        <span class="route-dot one" aria-hidden="true"></span>
+        <span class="route-dot two" aria-hidden="true"></span>
+        <span class="route-dot three" aria-hidden="true"></span>
+        <div class="passport">
+          <strong>Go<br>For It</strong>
+          <span>Taiwan Global Pathfinders Initiative</span>
+        </div>
+        <div class="boarding">
+          <div class="label"><span>Applicant guide</span><span>115</span></div>
+          <div class="big">15-30</div>
+          <div class="small">計畫對象為 15 至 30 歲青年，分為築夢工場組與海外翱翔組。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section id="status">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Current Status</p>
+            <h2>目前應先看的三件事</h2>
+          </div>
+          <p>以下依官方網站 2026 年 5 月中旬可見資訊整理。送件前仍以官方平台、最新簡章 PDF 與報名系統提示為準。</p>
+        </div>
+        <div class="notice-grid">
+          <article class="notice deadline">
+            <strong>115 年第二梯次海外翱翔組延長 10 案</strong>
+            <p>官方下載頁標示預計於 2026 年 5 月 15 日台北時間中午 12:00 截止，其後系統關閉。</p>
+          </article>
+          <article class="notice">
+            <strong>築夢工場組目前未開放報名</strong>
+            <p>官方下載頁明確提醒：本次延長報名不包含築夢工場組，欲申請者需等待後續公告。</p>
+          </article>
+          <article class="notice">
+            <strong>已送出資料通常不能改</strong>
+            <p>官方提醒報名送出前務必確認，送出後專案小組不再提供查詢、修改及刪除。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="overview">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Overview</p>
+            <h2>這個計畫在做什麼</h2>
+          </div>
+          <p>青年百億海外圓夢基金計畫由教育部青年發展署推動，重點是協助臺灣青年走向國際，讓個人夢想、專業學習與社會影響力連在一起。</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <span class="tag">對象</span>
+            <h3>15 至 30 歲青年</h3>
+            <p>計畫針對青年族群，提供出國見習、培訓、交流或自主提案實作的機會。</p>
+          </article>
+          <article class="card">
+            <span class="tag">主軸</span>
+            <h3>國際鏈結與多元行動</h3>
+            <p>官方計畫說明強調國際鏈結、百工百業創新成長，以及青年多元創意行動。</p>
+          </article>
+          <article class="card">
+            <span class="tag">成果</span>
+            <h3>114 年度 1,463 名青年圓夢</h3>
+            <p>青年署新聞稿指出，114 年度包含海外翱翔組 1,273 名、築夢工場組 190 名青年完成海外圓夢。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="groups">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Groups</p>
+            <h2>組別怎麼選</h2>
+          </div>
+          <p>兩組不是難易度差異，而是任務型態不同：一個偏自主提案孵化，一個偏選擇既有海外機會與單位培訓。</p>
+        </div>
+        <div class="compare" role="table" aria-label="築夢工場組與海外翱翔組比較">
+          <div class="head">項目</div>
+          <div class="head">築夢工場組</div>
+          <div class="head">海外翱翔組</div>
+          <div class="label">核心定位</div>
+          <div>青年自主提案，透過孵化輔導把想法轉成可執行的海外行動。</div>
+          <div>從官方整合的國際組織、基金會、智庫、培訓或交流機會中挑選申請。</div>
+          <div class="label">適合對象</div>
+          <div>已有明確主題、可說明國外合作資源、能自己規劃行程與成果的人。</div>
+          <div>想參與特定單位、主題培訓、見習或交流，並能說明申請動機與回國規劃的人。</div>
+          <div class="label">文件重點</div>
+          <div>學經歷、企劃發想、執行期間、執行方式、預期效益、合作資源、推廣方式、安全與經費。</div>
+          <div>學經歷、對申請組織的了解、申請動機、回國影響力、經費需求、外語與其他證明文件。</div>
+          <div class="label">目前狀態</div>
+          <div>官方下載頁標示未開放報名。</div>
+          <div>115 年第二梯次再公布 10 案延長受理，官方頁面標示 2026.05.15 中午截止。</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Process</p>
+            <h2>從下載簡章到成果發表</h2>
+          </div>
+          <p>海外翱翔組官方頁面列出申請及報名、兩階段審查、公告錄取、出發圓夢、學成歸國與成果發表等流程。</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item" data-step="01">
+            <strong>下載簡章</strong>
+            <p>先下載最新簡章、報名文件與附件，確認自己看的版本適用當梯次。</p>
+          </article>
+          <article class="timeline-item" data-step="02">
+            <strong>選擇計畫</strong>
+            <p>到圓夢一覽表確認年齡區間、主題、名額、地點與執行限制。</p>
+          </article>
+          <article class="timeline-item" data-step="03">
+            <strong>撰寫申請書</strong>
+            <p>把申請動機、能力證明、預算、安全計畫與回國影響力寫具體。</p>
+          </article>
+          <article class="timeline-item" data-step="04">
+            <strong>線上報名</strong>
+            <p>註冊登入、填寫資料、上傳文件。截止前避免壓線送出。</p>
+          </article>
+          <article class="timeline-item" data-step="05">
+            <strong>書審與面談</strong>
+            <p>書面審查通過後參與面談，回答適配度、可行性與風險管理。</p>
+          </article>
+          <article class="timeline-item" data-step="06">
+            <strong>執行與成果</strong>
+            <p>錄取後簽署文件、出國執行，歸國後依規定請領與參與成果發表。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="prepare">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Preparation</p>
+            <h2>申請書要讓評審看見什麼</h2>
+          </div>
+          <p>比起堆砌夢想口號，申請書更需要證明：你了解目標、能執行、能控風險，回來後能把經驗轉成影響力。</p>
+        </div>
+        <div class="split">
+          <div class="strategy-list">
+            <article class="strategy-item">
+              <b>1</b>
+              <div>
+                <h3>主題要能回答「為什麼是你」</h3>
+                <p>把過去經驗、正在做的事與海外機會連成一條線。不是只說想去，而是說你已經走到哪裡，為什麼這一步需要國際現場。</p>
+              </div>
+            </article>
+            <article class="strategy-item">
+              <b>2</b>
+              <div>
+                <h3>把合作與行程寫到可查核</h3>
+                <p>列出合作單位、接觸窗口、地點、交通、住宿、保險與每階段產出。越像真的能執行，越能降低評審的不確定感。</p>
+              </div>
+            </article>
+            <article class="strategy-item">
+              <b>3</b>
+              <div>
+                <h3>預算要有必要性</h3>
+                <p>經費可包含國際來回經濟艙機票、當地生活費、保險、報名費、翻譯、材料、醫療、行前培訓與簽證行政作業等，但每項都要能說明用途。</p>
+              </div>
+            </article>
+            <article class="strategy-item">
+              <b>4</b>
+              <div>
+                <h3>成果要能延續</h3>
+                <p>回國後不要只寫心得分享。可以設計工作坊、公開報告、社群內容、校園分享、作品集或合作延伸，並盡量量化預期觸及。</p>
+              </div>
+            </article>
+          </div>
+          <aside class="checklist" aria-label="申請前檢核清單">
+            <h3>送件前檢核</h3>
+            <label class="check"><input type="checkbox">確認官方簡章版本與適用梯次。</label>
+            <label class="check"><input type="checkbox">確認年齡、國籍、組別與報名限制。</label>
+            <label class="check"><input type="checkbox">確認所有附件格式、檔名與上傳欄位。</label>
+            <label class="check"><input type="checkbox">確認經費表金額、幣別與必要性說明。</label>
+            <label class="check"><input type="checkbox">確認保險、安全管控與緊急聯絡方案。</label>
+            <label class="check"><input type="checkbox">確認送出後資料通常無法修改。</label>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="sources">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Sources</p>
+            <h2>官方來源</h2>
+          </div>
+          <p>這個頁面只做整理與導讀，不取代官方公告。申請前請重新打開以下來源核對。</p>
+        </div>
+        <div class="source-grid">
+          <article class="source-card">
+            <div>
+              <h3>計畫官方網站</h3>
+              <p>計畫說明、登入報名、圓夢一覽表與最新消息。</p>
+            </div>
+            <a href="https://twpathfinder.org/" target="_blank" rel="noopener">twpathfinder.org</a>
+          </article>
+          <article class="source-card">
+            <div>
+              <h3>簡章下載</h3>
+              <p>下載最新簡章、報名文件與其他附件。</p>
+            </div>
+            <a href="https://twpathfinder.org/downloads" target="_blank" rel="noopener">前往下載頁</a>
+          </article>
+          <article class="source-card">
+            <div>
+              <h3>青年發展署計畫頁</h3>
+              <p>教育部青年發展署的政策與新聞公告。</p>
+            </div>
+            <a href="https://www.yda.gov.tw/plan.aspx?p=3058" target="_blank" rel="noopener">前往青年署</a>
+          </article>
+          <article class="source-card">
+            <div>
+              <h3>築夢工場組</h3>
+              <p>自主提案與孵化輔導的文件準備方向。</p>
+            </div>
+            <a href="https://twpathfinder.org/about_dream" target="_blank" rel="noopener">查看組別說明</a>
+          </article>
+          <article class="source-card">
+            <div>
+              <h3>海外翱翔組</h3>
+              <p>官方海外機會、報名流程與申請資料重點。</p>
+            </div>
+            <a href="https://twpathfinder.org/about_overseas" target="_blank" rel="noopener">查看組別說明</a>
+          </article>
+          <article class="source-card">
+            <div>
+              <h3>常見問答</h3>
+              <p>送件限制、帳號、文件與報名問題請先核對 FAQ。</p>
+            </div>
+            <a href="https://twpathfinder.org/faq" target="_blank" rel="noopener">查看 FAQ</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="cta-band">
+      <div class="cta-inner">
+        <div>
+          <h2>最後一步：回官方平台核對</h2>
+          <p>這份導覽適合快速建立申請地圖；正式送件時，請以官方網站、最新簡章 PDF、報名系統和專案小組回覆為準。</p>
+        </div>
+        <a class="button" href="https://twpathfinder.org/user/signup" target="_blank" rel="noopener">前往登入 / 報名</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>青年百億海外圓夢基金計畫快速導覽</span>
+      <span>非官方整理｜資料更新 2026.05.13</span>
+    </div>
+  </footer>
+</body>
+</html>
